@@ -9,7 +9,7 @@ concurrency:
 
 jobs:
   deploy-app:
-    runs-on: ubuntu-latest
+        runs-on: ubuntu-24.04
     env:
       # 必填！每个账号邮箱空一格
       CF_USERNAMES: "" 
